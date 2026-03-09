@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categorie Luxe | Charm & Own</title>
+  <link rel="icon" type="image/jpeg" href="../assets/img/logo/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="luxe" class="page-shell">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo/logo.jpeg" alt="Logo Charm and Own">
+        <div><div class="brand-title">Charm & Own</div><div class="brand-subtitle">Charm it. Own it.</div></div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Ouvrir le menu">+</button>
+      <nav class="main-nav" data-main-nav>
+        <a href="../index.html">Accueil</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="categorie-luxe.html" class="active">Categorie Luxe</a>
+        <a href="categorie-tech.html">Categorie Tech</a>
+        <a href="panier.html">Panier <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Gamme cuir / velours</p>
+        <h1>Collection Luxe</h1>
+      </div>
+      <p>Selection de pieces raffinées pour sacs premium.</p>
+    </div>
+
+    <div class="filter-bar panel">
+      <input class="input" data-filter data-filter-search type="search" placeholder="Recherche dans Luxe...">
+      <select class="select" data-filter data-filter-category>
+        <option value="all">Toutes categories</option>
+        <option value="felt">Felt</option>
+        <option value="luxe">Luxe cuir</option>
+        <option value="tech">Tech GPS</option>
+        <option value="mini">Mini soiree</option>
+      </select>
+      <select class="select" data-filter data-filter-gps>
+        <option value="all">GPS: tout</option>
+        <option value="yes">GPS inclus</option>
+        <option value="no">Sans GPS</option>
+      </select>
+      <select class="select" data-filter data-filter-sort>
+        <option value="featured">Trier: Selection</option>
+        <option value="price-asc">Prix croissant</option>
+        <option value="price-desc">Prix decroissant</option>
+      </select>
+    </div>
+
+    <section class="products-grid" data-boutique-grid></section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>&copy; <span data-year></span> Charm & Own</p></div></footer>
+  <section class="modal" data-welcome-modal><div class="modal-card"><h2>Luxe Access</h2><p>Pieces couture avec finitions or satinees.</p><button class="btn btn-primary" data-close-welcome>Entrer</button></div></section>
+  <div class="toast-wrap" data-toast-wrap></div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charm & Own | Charm it. Own it.</title>
+  <meta name="description" content="Organisateur de sac premium avec GPS integre. Elegance artisanale et securite intelligente.">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home" class="page-shell">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo/logo.jpeg" alt="Logo Charm and Own">
+        <div>
+          <div class="brand-title">Charm & Own</div>
+          <div class="brand-subtitle">Charm it. Own it.</div>
+        </div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Ouvrir le menu">+</button>
+      <nav class="main-nav" data-main-nav>
+        <a href="index.html" class="active">Accueil</a>
+        <a href="pages/boutique.html">Boutique</a>
+        <a href="pages/categorie-luxe.html">Categorie Luxe</a>
+        <a href="pages/categorie-tech.html">Categorie Tech</a>
+        <a href="pages/panier.html">Panier <span data-cart-count>0</span></a>
+        <a href="pages/login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Runway Utility 2026</p>
+          <h1>Le style d'une maison de mode. La precision d'un produit tech.</h1>
+          <p>
+            Charm & Own transforme votre sac en espace editorialement organise.
+            Des lignes nettes, une finition premium, et un GPS discret pour garder le controle partout.
+          </p>
+          <p class="price-note">Collection complete a partir de <strong>60 DH</strong> jusqu'a <strong>85 DH</strong>.</p>
+          <div class="action-row">
+            <a class="btn btn-primary" href="pages/boutique.html">Explorer la collection</a>
+            <a class="btn btn-secondary" href="pages/categorie-tech.html">Voir la gamme GPS</a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <span class="hero-badge">Dualite Charm / Own</span>
+          <img src="assets/img/editorial/editorial-1.jpeg" alt="Univers Charm and Own">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selection maison</p>
+          <h2>Pieces Iconiques</h2>
+        </div>
+        <p>Quelques modeles phares. Cliquez pour voir le detail.</p>
+      </div>
+      <div class="products-grid" data-featured-grid></div>
+
+      <div class="action-row" style="justify-content:center; margin-top: 1.2rem;">
+        <a class="btn btn-primary" href="pages/boutique.html">Decouvrir tous les produits</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Charm & Own</h3>
+        <p>Organisateurs de sac haute couture avec securite embarquee.</p>
+      </div>
+      <div>
+        <h3>Navigation</h3>
+        <p><a href="pages/boutique.html">Boutique</a></p>
+        <p><a href="pages/panier.html">Panier</a></p>
+        <p><a href="pages/commande.html">Commande</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@charmandown.com</p>
+        <p>Casablanca, Maroc</p>
+        <p>&copy; <span data-year></span> Charm & Own</p>
+        <p>Site realise par <a href="https://mohamedjananne.online/" target="_blank" rel="noopener noreferrer">Mohamed Jannae</a> - Developer</p>
+      </div>
+    </div>
+  </footer>
+
+  <section class="modal" data-welcome-modal>
+    <div class="modal-card">
+      <p class="eyebrow">Bienvenue</p>
+      <h2>Une experience boutique privee vous attend.</h2>
+      <p>
+        Profitez de -10% sur votre premiere commande avec le code <strong>CHARM10</strong>. Offre de bienvenue affichee une seule fois.
+      </p>
+      <div class="action-row">
+        <button class="btn btn-primary" data-close-welcome>Entrer dans l'univers</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast-wrap" data-toast-wrap></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

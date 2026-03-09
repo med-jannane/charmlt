@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription | Charm & Own</title>
+  <link rel="icon" type="image/jpeg" href="../assets/img/logo/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="inscription" class="page-shell">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo/logo.jpeg" alt="Logo Charm and Own">
+        <div><div class="brand-title">Charm & Own</div><div class="brand-subtitle">Charm it. Own it.</div></div>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Ouvrir le menu">+</button>
+      <nav class="main-nav" data-main-nav>
+        <a href="../index.html">Accueil</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="panier.html">Panier <span data-cart-count>0</span></a>
+        <a href="login.html" class="active">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container auth-wrap">
+    <form class="panel reveal" data-auth-form>
+      <p class="eyebrow">Nouveau compte</p>
+      <h1>Inscription</h1>
+      <div class="grid-2">
+        <label>Prenom<input class="input" type="text" required></label>
+        <label>Nom<input class="input" type="text" required></label>
+      </div>
+      <label>Email<input class="input" type="email" required></label>
+      <label>Mot de passe<input class="input" type="password" required></label>
+      <label>Confirmer le mot de passe<input class="input" type="password" required></label>
+      <div class="action-row">
+        <button class="btn btn-primary" type="submit">Creer mon compte</button>
+        <a class="btn btn-secondary" href="login.html">J'ai deja un compte</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer"><div class="container"><p>&copy; <span data-year></span> Charm & Own</p></div></footer>
+  <section class="modal" data-welcome-modal><div class="modal-card"><h2>Bienvenue dans Charm Club</h2><p>Inscription rapide pour lancer votre premiere commande.</p><button class="btn btn-primary" data-close-welcome>Commencer</button></div></section>
+  <div class="toast-wrap" data-toast-wrap></div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
